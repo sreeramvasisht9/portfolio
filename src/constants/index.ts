@@ -8,6 +8,7 @@ import {
   hms,
   aws,
   html,
+  java,
   css,
   javascript,
   reactjs,
@@ -44,7 +45,7 @@ export const services = [
   },
   {
     title: "Java Programmer",
-    icon: uiux,
+    icon: java,
   },
 ];
 
